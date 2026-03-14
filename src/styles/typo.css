@@ -1,0 +1,30 @@
+/**
+ * Typography CSS Variables
+ * Figma: chip.label
+ */
+
+@theme {
+  --typo-chip-label-font-family: Roboto;
+  --typo-chip-label-font-weight: 400;
+  --typo-chip-label-font-size: 13px;
+  --typo-chip-label-line-height: 18px;
+  --typo-chip-label-letter-spacing: 0.16px;
+}
+
+:root {
+  /* chip.label */
+  --typo-chip-label-font-family: Roboto;
+  --typo-chip-label-font-weight: 400;
+  --typo-chip-label-font-size: 13px;
+  --typo-chip-label-line-height: 18px;
+  --typo-chip-label-letter-spacing: 0.16px;
+}
+
+/* chip-label 유틸리티 클래스 */
+.typo-chip-label {
+  font-family: var(--typo-chip-label-font-family);
+  font-weight: var(--typo-chip-label-font-weight);
+  font-size: var(--typo-chip-label-font-size);
+  line-height: var(--typo-chip-label-line-height);
+  letter-spacing: var(--typo-chip-label-letter-spacing);
+}
