@@ -1,7 +1,5 @@
 @import "tailwindcss";
 @config "../tailwind.config.ts";
-
-@import "./styles/color.css";
 @import "./styles/typo.css";
 
 :root {

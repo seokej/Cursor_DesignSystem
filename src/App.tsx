@@ -3,9 +3,6 @@ import "./App.css";
 import { Chip } from "./components/ui/chip";
 
 function App() {
-  const [count, setCount] = useState(0);
-
-  return (
     <>
       <Chip label="Chip" />
       <Chip label="Chip" variant="outlined" />
